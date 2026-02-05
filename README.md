@@ -1,6 +1,27 @@
 # company-database-project
 Company database schema and SQL queries
 
+# Company Database Project
+
+This project models a company database using MySQL.
+
+## Features
+- Employees, branches, clients, suppliers
+- One-to-many and many-to-many relationships
+- ERD-based relational design
+- Analytical SQL queries
+
+## Technologies
+- MySQL 
+- SQL
+- ER diagrams
+- PopSQL (MySQL library) 
+
+## How to Run
+1. Run schema/create_tables.sql
+2. Run data/insert_sample_data.sql
+3. Execute queries from queries/business_queries.sql
+
 Company Data Storage Requirements
 The company is organized into branches. Each branch has a unique number, a name, and a particular employee who manages it.
 
